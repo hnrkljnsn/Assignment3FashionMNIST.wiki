@@ -1,4 +1,4 @@
-**Welcome to the Assignment3FashionMNIST wiki!**
+**Welcome to the wiki for assignment 3 in the course Machine Learning!**
 
 # Hyperparameters and Justifications
 
